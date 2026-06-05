@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/:shortCode",
+      "destination": "https://url-shortener-production-591f.up.railway.app/:shortCode"
+    }
+  ]
+}
